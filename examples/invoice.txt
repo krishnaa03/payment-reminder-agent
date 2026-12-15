@@ -1,0 +1,8 @@
+TAX INVOICE
+Invoice No: INV-2041    Date: 03/11/2026
+Bill To: Ramesh Traders   Phone: +91 9876543210
+Cotton sarees x 12
+Subtotal: Rs 12,400.00
+GST 18%: Rs 2,232.00
+Total Due: Rs 14,632.00
+Payment Terms: Net 15

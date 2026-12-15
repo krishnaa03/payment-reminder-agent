@@ -1,0 +1,12 @@
+[project]
+name = "payment-reminder-agent"
+version = "0.1.0"
+description = "AI agent that helps small businesses collect unpaid invoices over WhatsApp"
+requires-python = ">=3.12"
+dependencies = ["anthropic", "pydantic", "google-play-scraper"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
